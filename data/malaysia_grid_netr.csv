@@ -1,0 +1,49 @@
+cluster,state,year,dc_it_load_mw,pue,grid_demand_mw,water_ml_day,coal_share_pct,gas_share_pct,renewable_share_pct,carbon_intensity_kg_mwh,annual_co2_kt,committed_capex_rm_bn
+Sedenak Tech Park (STeP),Johor,2023,145,1.46,211.7,4.2,52.0,39.0,9.0,575,1066.3,12.5
+Sedenak Tech Park (STeP),Johor,2024,265,1.42,376.3,7.3,50.0,39.5,10.5,556,1832.8,24.8
+Sedenak Tech Park (STeP),Johor,2025,440,1.38,607.2,11.4,47.5,40.0,12.5,534,2840.2,39.0
+Sedenak Tech Park (STeP),Johor,2026,680,1.34,911.2,16.6,44.5,40.5,15.0,510,4070.9,54.5
+Sedenak Tech Park (STeP),Johor,2027,920,1.31,1205.2,21.4,41.0,41.0,18.0,482,5088.7,68.0
+Sedenak Tech Park (STeP),Johor,2028,1160,1.28,1484.8,25.6,37.5,41.0,21.5,454,5905.1,81.5
+Sedenak Tech Park (STeP),Johor,2029,1380,1.26,1738.8,29.1,34.0,41.0,25.0,428,6519.3,94.0
+Sedenak Tech Park (STeP),Johor,2030,1580,1.24,1959.2,31.8,30.0,41.0,29.0,398,6830.7,106.0
+Nusajaya Tech Park,Johor,2023,115,1.48,170.2,3.5,52.0,39.0,9.0,575,857.3,10.2
+Nusajaya Tech Park,Johor,2024,220,1.44,316.8,6.3,50.0,39.5,10.5,556,1543.0,21.5
+Nusajaya Tech Park,Johor,2025,380,1.40,532.0,10.2,47.5,40.0,12.5,534,2488.6,34.8
+Nusajaya Tech Park,Johor,2026,575,1.35,776.3,14.5,44.5,40.5,15.0,510,3468.2,49.2
+Nusajaya Tech Park,Johor,2027,790,1.32,1042.8,18.8,41.0,41.0,18.0,482,4403.0,63.5
+Nusajaya Tech Park,Johor,2028,995,1.29,1283.6,22.5,37.5,41.0,21.5,454,5104.9,76.0
+Nusajaya Tech Park,Johor,2029,1190,1.27,1511.3,25.8,34.0,41.0,25.0,428,5666.4,88.0
+Nusajaya Tech Park,Johor,2030,1360,1.25,1700.0,28.4,30.0,41.0,29.0,398,5927.0,99.5
+Kempas & Kulai AI Belt,Johor,2023,65,1.50,97.5,2.0,52.0,39.0,9.0,575,491.1,6.4
+Kempas & Kulai AI Belt,Johor,2024,145,1.45,210.3,4.2,50.0,39.5,10.5,556,1024.3,14.8
+Kempas & Kulai AI Belt,Johor,2025,275,1.40,385.0,7.5,47.5,40.0,12.5,534,1801.0,25.5
+Kempas & Kulai AI Belt,Johor,2026,445,1.36,605.2,11.4,44.5,40.5,15.0,510,2703.8,38.4
+Kempas & Kulai AI Belt,Johor,2027,630,1.32,831.6,15.1,41.0,41.0,18.0,482,3511.2,51.0
+Kempas & Kulai AI Belt,Johor,2028,820,1.29,1057.8,18.6,37.5,41.0,21.5,454,4206.9,63.2
+Kempas & Kulai AI Belt,Johor,2029,990,1.27,1257.3,21.5,34.0,41.0,25.0,428,4714.0,74.5
+Kempas & Kulai AI Belt,Johor,2030,1150,1.25,1437.5,23.9,30.0,41.0,29.0,398,5011.8,85.0
+Cyberjaya Core DC Hub,Selangor,2023,215,1.52,326.8,6.1,52.0,39.0,9.0,575,1646.1,16.8
+Cyberjaya Core DC Hub,Selangor,2024,275,1.49,409.8,7.5,50.0,39.5,10.5,556,1996.0,21.4
+Cyberjaya Core DC Hub,Selangor,2025,355,1.45,514.8,9.2,47.5,40.0,12.5,534,2408.1,27.6
+Cyberjaya Core DC Hub,Selangor,2026,450,1.42,639.0,11.1,44.5,40.5,15.0,510,2854.8,34.2
+Cyberjaya Core DC Hub,Selangor,2027,540,1.39,750.6,12.8,41.0,41.0,18.0,482,3169.3,41.0
+Cyberjaya Core DC Hub,Selangor,2028,630,1.36,856.8,14.2,37.5,41.0,21.5,454,3407.5,47.8
+Cyberjaya Core DC Hub,Selangor,2029,715,1.34,958.1,15.5,34.0,41.0,25.0,428,3592.2,54.0
+Cyberjaya Core DC Hub,Selangor,2030,795,1.32,1049.4,16.6,30.0,41.0,29.0,398,3658.6,60.2
+Bukit Jalil & Klang Valley,Kuala Lumpur,2023,125,1.55,193.8,3.6,52.0,39.0,9.0,575,976.2,9.8
+Bukit Jalil & Klang Valley,Kuala Lumpur,2024,155,1.52,235.6,4.3,50.0,39.5,10.5,556,1147.5,12.6
+Bukit Jalil & Klang Valley,Kuala Lumpur,2025,195,1.48,288.6,5.2,47.5,40.0,12.5,534,1350.0,16.0
+Bukit Jalil & Klang Valley,Kuala Lumpur,2026,245,1.45,355.3,6.2,44.5,40.5,15.0,510,1587.3,20.2
+Bukit Jalil & Klang Valley,Kuala Lumpur,2027,295,1.42,418.9,7.1,41.0,41.0,18.0,482,1768.8,24.5
+Bukit Jalil & Klang Valley,Kuala Lumpur,2028,345,1.39,479.6,8.0,37.5,41.0,21.5,454,1907.4,28.8
+Bukit Jalil & Klang Valley,Kuala Lumpur,2029,395,1.37,541.2,8.8,34.0,41.0,25.0,428,2029.1,33.0
+Bukit Jalil & Klang Valley,Kuala Lumpur,2030,440,1.35,594.0,9.4,30.0,41.0,29.0,398,2070.9,37.2
+Penang & Northern Edge,Pulau Pinang,2023,40,1.50,60.0,1.1,52.0,39.0,9.0,575,302.2,3.4
+Penang & Northern Edge,Pulau Pinang,2024,58,1.47,85.3,1.5,50.0,39.5,10.5,556,415.5,5.1
+Penang & Northern Edge,Pulau Pinang,2025,85,1.43,121.6,2.1,47.5,40.0,12.5,534,568.8,7.4
+Penang & Northern Edge,Pulau Pinang,2026,120,1.40,168.0,2.9,44.5,40.5,15.0,510,750.6,10.5
+Penang & Northern Edge,Pulau Pinang,2027,160,1.37,219.2,3.7,41.0,41.0,18.0,482,925.5,14.0
+Penang & Northern Edge,Pulau Pinang,2028,205,1.34,274.7,4.5,37.5,41.0,21.5,454,1092.5,17.8
+Penang & Northern Edge,Pulau Pinang,2029,255,1.31,334.1,5.3,34.0,41.0,25.0,428,1252.6,21.8
+Penang & Northern Edge,Pulau Pinang,2030,305,1.28,390.4,6.1,30.0,41.0,29.0,398,1361.1,26.0
