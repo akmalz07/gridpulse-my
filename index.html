@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GridPulse MY — Johor AI Data Centers, TNB Grid Reserve &amp; NETR ESG Analytics</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grid-glow grid-glow-1"></div>
+  <div class="grid-glow grid-glow-2"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="bolt-logo" aria-hidden="true">
+        <svg viewBox="0 0 36 36" width="34" height="34">
+          <rect x="4" y="4" width="28" height="28" rx="8" fill="rgba(16,185,129,0.16)" stroke="#34d399" stroke-width="2"/>
+          <path d="M20 7L10 20h7l-1 9 10-13h-7l1-9z" fill="#f59e0b" stroke="#fef3c7" stroke-width="0.9" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div>
+        <h1>GridPulse MY 🇲🇾</h1>
+        <p class="brand-sub">Johor AI Data Center Gigawatt Surge, TNB Peninsular Grid Reserve &amp; NETR Carbon BI</p>
+      </div>
+    </div>
+
+    <nav class="nav-tabs" role="tablist" aria-label="Energy analytics modules">
+      <button class="nav-tab active" data-tab="demand" role="tab" aria-selected="true">
+        <span class="tab-dot emerald"></span>Johor AI Surge &amp; Grid Mix
+      </button>
+      <button class="nav-tab" data-tab="netr" role="tab" aria-selected="false">
+        <span class="tab-dot gold"></span>TNB Reserve &amp; NETR Stress Lab
+      </button>
+      <button class="nav-tab" data-tab="sql" role="tab" aria-selected="false">
+        <span class="tab-dot cyan"></span>SQL Workbench &amp; ESG Brief
+      </button>
+    </nav>
+
+    <div class="status-pill">
+      <span class="pulse"></span>
+      <span>NETR 2030 Target: 31% RE · 20% Reserve Floor</span>
+    </div>
+  </header>
+
+  <main class="studio-main">
+    <!-- ==================== TAB 1: JOHOR AI SURGE & GRID MIX ==================== -->
+    <section id="tab-demand" class="tab-panel active">
+      <div class="panel-header">
+        <div>
+          <h2>Malaysia AI Data Center Gigawatt Expansion, Water &amp; Power Mix (2023–2030)</h2>
+          <p>Track how hyperscale AI campuses in <strong>Sedenak (STeP)</strong>, <strong>Nusajaya</strong>, and <strong>Kempas–Kulai (Johor)</strong> alongside <strong>Cyberjaya</strong> reshape TNB's Peninsular power demand, cooling water usage, and Scope 2 CO₂ emissions.</p>
+        </div>
+        <div class="toolbar-inline">
+          <label class="control-chip">
+            <span>Snapshot Year</span>
+            <select id="grid-year">
+              <option value="2023">2023</option>
+              <option value="2024">2024</option>
+              <option value="2025">2025</option>
+              <option value="2026" selected>2026</option>
+              <option value="2027">2027</option>
+              <option value="2028">2028</option>
+              <option value="2029">2029</option>
+              <option value="2030">2030</option>
+            </select>
+          </label>
+          <button id="btn-export-grid-csv" class="btn btn-primary">Download Energy CSV</button>
+        </div>
+      </div>
+
+      <div class="kpi-grid-5">
+        <div class="card kpi-card">
+          <span class="kpi-label">Total AI DC Grid Load</span>
+          <span class="kpi-value mono emerald-txt" id="kpi-dc-gw">3.46 GW</span>
+          <span class="small muted" id="kpi-dc-growth">vs 2023 baseline</span>
+        </div>
+        <div class="card kpi-card">
+          <span class="kpi-label">Johor Share of AI Load</span>
+          <span class="kpi-value mono gold-txt" id="kpi-johor-share">66.4%</span>
+          <span class="small muted" id="kpi-johor-gw">2.29 GW across 3 clusters</span>
+        </div>
+        <div class="card kpi-card">
+          <span class="kpi-label">Cooling Water Demand</span>
+          <span class="kpi-value mono cyan-txt" id="kpi-water-mld">62.7 MLD</span>
+          <span class="small muted">Million litres/day (Johor focus)</span>
+        </div>
+        <div class="card kpi-card">
+          <span class="kpi-label">Scope 2 CO₂ Emissions</span>
+          <span class="kpi-value mono rose-txt" id="kpi-co2-mt">15.44 Mt</span>
+          <span class="small muted" id="kpi-ci-sub">Grid intensity: 510 kg/MWh</span>
+        </div>
+        <div class="card kpi-card">
+          <span class="kpi-label">Committed AI &amp; Grid Capex</span>
+          <span class="kpi-value mono violet-txt" id="kpi-capex-rm">RM 207.0B</span>
+          <span class="small muted">DC + TNB 275kV/500kV subs</span>
+        </div>
+      </div>
+
+      <div class="grid-2-col">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3>8-Year AI Data Center Power Ramp by Cluster (GW, 2023–2030)</h3>
+              <span class="muted small">Stacked gigawatt trajectory showing Johor's explosive share climbing past 71% by 2030</span>
+            </div>
+          </div>
+          <canvas id="dc-ramp-canvas" width="580" height="340" class="full-canvas"></canvas>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3>Peninsular Generation Mix &amp; Cluster Cooling Water Intensity</h3>
+              <span class="muted small">Top: Coal vs. Gas vs. Solar/RE transition (NETR) · Bottom: Cluster water draw (MLD)</span>
+            </div>
+          </div>
+          <canvas id="grid-mix-canvas" width="560" height="340" class="full-canvas"></canvas>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h3>Malaysia AI Data Center Clusters Ledger</h3>
+          <span class="muted small">Sorted by Grid Power Demand (MW)</span>
+        </div>
+        <div class="table-scroll">
+          <table class="data-table mono">
+            <thead>
+              <tr>
+                <th>AI / DC Cluster</th>
+                <th>State</th>
+                <th>IT Load (MW)</th>
+                <th>PUE</th>
+                <th>Grid Load (MW)</th>
+                <th>Cooling Water</th>
+                <th>Annual CO₂</th>
+                <th>Committed Capex</th>
+              </tr>
+            </thead>
+            <tbody id="grid-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: TNB RESERVE & NETR STRESS LAB ==================== -->
+    <section id="tab-netr" class="tab-panel">
+      <div class="panel-header">
+        <div>
+          <h2>TNB Peninsular Grid Reserve Margin &amp; NETR Decarbonization Stress-Test</h2>
+          <p>Simulate whether TNB's Peninsular grid can absorb <strong>Johor's AI gigawatt surge</strong> while retiring coal plants and maintaining the <strong>20% safe reserve margin floor</strong> under Malaysia's NETR roadmap.</p>
+        </div>
+        <div class="toolbar-inline">
+          <select id="netr-preset" class="control-select" aria-label="Grid scenario">
+            <option value="baseline" selected>NETR Baseline 2030 (1.0x AI · +2.0 GW Solar/BESS)</option>
+            <option value="boom">Johor AI Hyper-Boom (1.55x AI · +1.0 GW Solar · Coal Lag)</option>
+            <option value="green">Accelerated NETR Green Grid (1.2x AI · +6.5 GW Solar/BESS · Liquid PUE 1.18)</option>
+            <option value="crunch">Grid Crunch Shock (1.65x AI · 45% Early Coal Exit · Air PUE 1.45)</option>
+          </select>
+          <button id="btn-rerun-grid-mc" class="btn btn-primary">Re-Run 1,000 Monte Carlo</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="sliders-grid-5">
+          <label class="slider-field">
+            <div class="slider-label"><span>Johor AI Surge Multiplier</span><strong class="mono gold-txt" id="gp-ai-val">1.00×</strong></div>
+            <input id="gp-ai" type="range" min="0.6" max="1.8" step="0.05" value="1.0" />
+          </label>
+          <label class="slider-field">
+            <div class="slider-label"><span>NETR Solar + BESS Added</span><strong class="mono emerald-txt" id="gp-re-val">+2.0 GW</strong></div>
+            <input id="gp-re" type="range" min="0" max="8" step="0.5" value="2.0" />
+          </label>
+          <label class="slider-field">
+            <div class="slider-label"><span>Early Coal Retirement</span><strong class="mono rose-txt" id="gp-coal-val">15%</strong></div>
+            <input id="gp-coal" type="range" min="0" max="60" step="5" value="15" />
+          </label>
+          <label class="slider-field">
+            <div class="slider-label"><span>2030 Target DC PUE</span><strong class="mono cyan-txt" id="gp-pue-val">1.28</strong></div>
+            <input id="gp-pue" type="range" min="1.15" max="1.55" step="0.01" value="1.28" />
+          </label>
+          <label class="slider-field">
+            <div class="slider-label"><span>Carbon Price (ESG)</span><strong class="mono violet-txt" id="gp-ctax-val">RM 45/t</strong></div>
+            <input id="gp-ctax" type="range" min="0" max="150" step="5" value="45" />
+          </label>
+        </div>
+      </div>
+
+      <div class="kpi-grid-5">
+        <div class="card kpi-card" id="gp-verdict-card">
+          <span class="kpi-label">Grid &amp; NETR Verdict</span>
+          <span class="kpi-value mono emerald-txt" id="gp-verdict">ON TRACK</span>
+          <span class="small muted" id="gp-verdict-sub">Safe reserve &amp; RE aligned</span>
+        </div>
+        <div class="card kpi-card">
+          <span class="kpi-label">2030 Reserve Margin</span>
+          <span class="kpi-value mono cyan-txt" id="gp-rm-30">24.6%</span>
+          <span class="small muted" id="gp-peak-sub">Peak 28.8 GW / Cap 36.0 GW</span>
+        </div>
+        <div class="card kpi-card">
+          <span class="kpi-label">2030 Renewable Share</span>
+          <span class="kpi-value mono emerald-txt" id="gp-re-30">33.8%</span>
+          <span class="small muted" id="gp-coal-sub">Coal 23.9% · Gas 42.3%</span>
+        </div>
+        <div class="card kpi-card">
+          <span class="kpi-label">2030 AI CO₂ &amp; Tax</span>
+          <span class="kpi-value mono violet-txt" id="gp-co2-30">19.4 Mt</span>
+          <span class="small muted" id="gp-tax-sub">Carbon cost: RM 873M/yr</span>
+        </div>
+        <div class="card kpi-card">
+          <span class="kpi-label">MC Breach Prob (&lt;20%)</span>
+          <span class="kpi-value mono rose-txt" id="gp-mc-prob">18.4%</span>
+          <span class="small muted" id="gp-mc-p05">5% Worst-Case: 16.2%</span>
+        </div>
+      </div>
+
+      <div class="grid-2-col">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3>Peninsular Grid Reserve Margin Trajectory (2023–2030)</h3>
+              <span class="muted small">20% TNB reliability floor (amber) vs. 15% brownout crunch zone (crimson)</span>
+            </div>
+          </div>
+          <canvas id="reserve-line-canvas" width="580" height="340" class="full-canvas"></canvas>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h3>1,000-Run Monte Carlo 2030 Reserve Margin Distribution (%)</h3>
+              <span class="muted small">Stochastic uncertainty across Johor AI ramp, heatwave peak loads &amp; solar BESS delays</span>
+            </div>
+            <span class="badge cyan mono" id="grid-mc-badge">Mean: 24.5%</span>
+          </div>
+          <canvas id="grid-mc-canvas" width="560" height="340" class="full-canvas"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: SQL WORKBENCH & ESG POLICY BRIEF ==================== -->
+    <section id="tab-sql" class="tab-panel">
+      <div class="panel-header">
+        <div>
+          <h2>SQL Energy &amp; ESG Workbench + TNB / NETR Executive Playbook</h2>
+          <p>Run 6 SQLite-verified analytical SQL queries on <code>malaysia_grid_netr</code> (<code>GROUP BY</code>, CTEs, <code>LAG()</code> YoY GW growth, <code>RANK()</code>) and review strategic insights for TNB, YTL Power, and Big 4 ESG advisory.</p>
+        </div>
+        <div class="toolbar-inline">
+          <button id="btn-run-grid-sql" class="btn btn-primary">▶ Run SQL Query</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h3>Pre-Built Energy &amp; ESG SQL Queries (Verified in SQLite3)</h3>
+          <span class="mono small muted">Table: malaysia_grid_netr</span>
+        </div>
+        <div class="sql-presets" id="grid-sql-presets">
+          <button class="sql-pill active" data-q="q1">Q1: 2030 AI Power &amp; Water Leaderboard</button>
+          <button class="sql-pill" data-q="q2">Q2: State GW, Water &amp; Capex (GROUP BY)</button>
+          <button class="sql-pill" data-q="q3">Q3: Annual GW Ramp &amp; YoY Growth (LAG)</button>
+          <button class="sql-pill" data-q="q4">Q4: 2023→2030 PUE &amp; CO₂ Shift (CTE)</button>
+          <button class="sql-pill" data-q="q5">Q5: Cooling Water &amp; Grid Stress Tiers</button>
+          <button class="sql-pill" data-q="q6">Q6: Top 2 Power Clusters / Yr (RANK)</button>
+        </div>
+        <textarea id="grid-sql-editor" class="sql-editor mono" rows="6" spellcheck="false"></textarea>
+        <div class="sql-meta mono small muted" id="grid-sql-meta">Returned 6 rows</div>
+        <div class="table-scroll" style="margin-top:10px">
+          <table class="data-table mono" id="grid-sql-table"></table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h3>Malaysia NETR &amp; AI Infrastructure — Executive Takeaways</h3>
+          <span class="badge emerald">Energy &amp; ESG STAR Insights</span>
+        </div>
+        <div class="insights-grid">
+          <div class="insight-item">
+            <h4>1. Johor Captures 71.5% of Malaysia's AI Gigawatts</h4>
+            <p>By 2030, <strong>Sedenak (STeP), Nusajaya &amp; Kempas–Kulai</strong> reach <strong>5.10 GW</strong> (of 7.13 GW national AI DC load) and draw <strong>84+ MLD of cooling water</strong>, requiring dedicated Johor 500kV substations and reclaimed-water pipelines.</p>
+          </div>
+          <div class="insight-item">
+            <h4>2. Coal Exit Without BESS Risks a Grid Crunch</h4>
+            <p>Retiring 40%+ coal capacity while AI demand surges 1.5x pushes Peninsular reserve margins <strong>below the 15% safety floor</strong>. Pairing <strong>LSS5/CRESS solar with grid-scale BESS</strong> + CCGT gas keeps margins safely above 20%.</p>
+          </div>
+          <div class="insight-item">
+            <h4>3. Liquid Cooling (PUE 1.18) Cuts Both GW &amp; Carbon Tax</h4>
+            <p>Transitioning hyperscale GPUs from air cooling (`PUE 1.45`) to direct-to-chip liquid cooling (`PUE 1.18`) shaves over <strong>1.5 GW of peak grid load</strong> and saves hundreds of millions in future Scope 2 carbon pricing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="studio-footer">
+    <span>GridPulse MY &middot; Johor AI Data Center Surge, TNB Grid Reserve &amp; NETR Carbon Analytics (Python, SQLite/SQL, Monte Carlo &amp; Interactive BI).</span>
+    <span class="mono">Run tests: python -m unittest discover -s tests -v</span>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
